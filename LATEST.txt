@@ -1,5 +1,5 @@
-version=v1.0.0-rc.7
-published_utc=2026-11-28T15:57:59Z
+version=v1.0.0-rc.8
+published_utc=2026-12-02T02:13:54Z
 
-2699df1c6feb0669d3140efc3079515e98133f674c41d6ee663eca3685b9b6b1  artvector-1.0.0-rc.7-android-arm64.apk
-338a0e1fd99fa56d7bf69f2e9ce0a1aa0f9cec7e5ab2fa7ad1e9aa9a76454bcf  artvector-1.0.0-rc.7-android-legacy-armeabi-v7a.apk
+2ac63c983f15ee25e932637670a1dbfb200f7fcf2b08d40f387a3bb2168ea70f  artvector-1.0.0-rc.8-android-arm64.apk
+7eb399b2e7a7e13064b80ce7bd1d8e43275804843d42e3270311ab69df697b85  artvector-1.0.0-rc.8-android-legacy-armeabi-v7a.apk
